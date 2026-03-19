@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cqtm72a2fhe4r"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u8vuu"]
+animations = [{
+"frames": [],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[node name="Player" type="Node2D" unique_id=1561644425]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=753032437]
+sprite_frames = SubResource("SpriteFrames_u8vuu")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1482741584]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=244061904]
